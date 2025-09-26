@@ -131,6 +131,7 @@ field_key_map = {
 match_type_map = {
     'FWP_MATCH_EQUAL': '=',
     'FWP_MATCH_FLAGS_ALL_SET': 'all',
+    'FWP_MATCH_FLAGS_ANY_SET': 'any',
     'FWP_MATCH_FLAGS_NONE_SET': 'none',
     'FWP_MATCH_NOT_EQUAL': '\u2260',
     'FWP_MATCH_RANGE': 'in'
