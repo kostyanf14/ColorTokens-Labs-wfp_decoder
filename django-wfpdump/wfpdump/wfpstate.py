@@ -375,6 +375,10 @@ class WfpState:
             value_low = self._get_condition_value(value.rangeValue.valueLow)
             value_high = self._get_condition_value(value.rangeValue.valueHigh)
             return '({}, {})'.format(value_low, value_high)
+        elif type == 'FWP_V4_ADDR_MASK':
+            ip = value.v4AddrMask.addr.cdata
+            mask = value.v4AddrMask.mask.cdata
+            return '{}/{}'.format(ip, mask)
 
     def _get_condition(self, condition):
 
